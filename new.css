@@ -1,0 +1,23 @@
+.leavemealone~section{
+    background-color: aqua;
+    border: 1px solid black;
+    border-radius: 16px;
+    padding: 16px;
+}
+html
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+body
+{
+    Background-color:#30d361;
+    display: flex;
+    justify-content: center;
+}
+.fard-container
+{
+    display:flex;
+}
